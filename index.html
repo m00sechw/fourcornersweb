@@ -256,6 +256,23 @@
   .pricing-foot svg{flex:none;margin-top:2px}
   .pricing-foot p{color:var(--muted)}
   .pricing-foot strong{color:var(--navy)}
+  .content-addon{
+    margin-top:22px;background:var(--navy);color:var(--mist);border-radius:22px;
+    padding:32px 34px;display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .content-addon h3{font-size:1.45rem;color:var(--mist)}
+  .content-addon h3 span{color:var(--coral)}
+  .content-addon .addon-copy{margin-top:10px;color:#d7e3f0;max-width:38rem}
+  .bundle{
+    background:rgba(247,249,251,.08);border:1px solid rgba(247,249,251,.22);
+    border-radius:16px;padding:22px;text-align:center;
+  }
+  .bundle .bundle-label{font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#b9c9da}
+  .bundle .bundle-price{font-family:"Zilla Slab",Georgia,serif;font-size:2.5rem;font-weight:700;color:var(--coral);line-height:1.1;margin:6px 0 2px}
+  .bundle .bundle-price small{font-family:"Public Sans",system-ui,sans-serif;font-size:.95rem;font-weight:600;color:#b9c9da}
+  .bundle p{color:#d7e3f0;font-size:.96rem}
+  .bundle strong{color:var(--mist)}
 
   /* ---------- Work ---------- */
   .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -401,6 +418,7 @@
     .tiles{max-width:520px}
     .price-grid{grid-template-columns:1fr;max-width:520px}
     .price-card.featured{order:-1;margin-top:14px}
+    .content-addon{grid-template-columns:1fr;padding:28px 24px}
     .steps{grid-template-columns:1fr 1fr;gap:36px 26px}
     .steps::before{display:none}
     .about-grid{grid-template-columns:1fr;gap:38px}
@@ -624,6 +642,18 @@
           <a class="btn btn-navy" href="mailto:Paul.dev.murray@gmail.com?subject=Website%20for%20my%20business">Ask about the care plan</a>
         </article>
       </div>
+
+      <article class="content-addon" aria-label="Monthly fresh content add-on and bundle pricing">
+        <div>
+          <h3>Fresh content, monthly — <span>$59/month</span> add-on</h3>
+          <p class="addon-copy">Google favours sites that stay active. Add 2–4 short posts a month — seasonal specials, new menu items, service-area pages (“pizza delivery in Whitby”) — written for your business and posted for you. You approve every post before it goes live. No ranking promises, just a site that keeps growing instead of sitting still.</p>
+        </div>
+        <div class="bundle">
+          <p class="bundle-label">Care plan + monthly content</p>
+          <p class="bundle-price">$119<small>/month</small></p>
+          <p>Together: <strong>$119/month (save $19)</strong></p>
+        </div>
+      </article>
 
       <div class="pricing-foot">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 5.8v5.4c0 4.4 3 7.6 7 9.3 4-1.7 7-4.9 7-9.3V5.8L12 3Z" stroke="#10243e" stroke-width="1.9" stroke-linejoin="round"/><path d="m9 11.8 2.2 2.2L15.4 9.6" stroke="#c73e2c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -850,6 +880,12 @@
             <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </summary>
           <p class="answer">That's the goal, and I build for it: every site is <strong>SEO-ready</strong>, with local SEO setup for Google and “near me” searches and a Google Business Profile cleanup so your listing, hours, and location line up. What I won't do is promise a ranking — <strong>no one can guarantee where Google puts you</strong>, and anyone who does is selling something. What you get is a fast, clear site set up properly, which is what gives you a real shot at showing up.</p>
+        </details>
+        <details>
+          <summary>Do I need ongoing SEO?
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <p class="answer">Your launch setup covers the basics. The monthly content add-on is for businesses that want to keep showing up for more searches over time — it's optional, and you can start or stop anytime.</p>
         </details>
         <details>
           <summary>Will I know if my website is working?
